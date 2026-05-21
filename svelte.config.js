@@ -10,7 +10,10 @@ const mdsvexOptions = {
 const config = {
 	extensions: ['.svelte', '.md', '.mdx'],
 	kit: {
-		adapter: adapter()
+		adapter: adapter(),
+		paths: {
+			assets: 'https://dummy-candidates.netlify.app'
+		}
 	},
 	preprocess: [vitePreprocess(), mdsvex(mdsvexOptions)]
 };
